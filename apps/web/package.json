@@ -47,7 +47,7 @@
     "react-doctor": "^0.9.23",
     "react-grab": "^0.2.0",
     "react-scan": "^0.5.7",
-    "typescript": "6.0.3",
+    "typescript": "7.1.2",
     "typescript-eslint": "^8.76.0",
     "typescript7": "npm:typescript@7.0.2",
     "vite": "^8.4.4",
